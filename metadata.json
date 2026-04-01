@@ -1,0 +1,5 @@
+{
+  "name": "PDF AI Chat",
+  "description": "Upload a PDF and chat with an AI about its content.",
+  "requestFramePermissions": []
+}
